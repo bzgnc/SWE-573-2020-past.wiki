@@ -1,5 +1,11 @@
 **Functional Requirements**
 
+**Operational Requirements**
+
+**Technical Requirements**
+
+**Transitional Requirements**
+
 Question: What is to be collected? Which topics should be covered? COVID, Fenerbahçe, Earthquake, Cryptocurrency, etc.
 
 Question 2: Which tool or what programming language should be used to collect data from social media? lang: R, Python? Open source tool and library examples: Web-Harvest (Toolkit), Storm (Service), Tweetinvi(API), Tweepy(Python Library)
