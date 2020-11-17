@@ -1,4 +1,4 @@
-# Functional Requirements
+**Functional Requirements**
 
 Question: What is to be collected? Which topics should be covered? COVID, Fenerbahçe, Earthquake, Cryptocurrency, etc.
 
