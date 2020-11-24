@@ -1,4 +1,4 @@
-1.	**Introduction**
+1.	**Introduction**<br>
 •	**Purpose**<br>
 The purpose of this document is to present a description of the SWE-573 project. It will explain the purpose and features of the software, the interfaces of the software, what the software will do and the constraints under which it must operate. This document is intended for users of the software and also potential developers.
 •	**Product Scope**<br>
