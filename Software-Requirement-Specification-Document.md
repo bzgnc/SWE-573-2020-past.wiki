@@ -22,6 +22,8 @@ This product is to be used to analyze the trends and observe the reactions of th
 
 Firstly, user will be met with a login screen. After authenticating, the user will reach the application interface. The interface includes a form for keyword selection and a drop down list of available social medias. It also requires the user to enter the date interval for the analysis to be performed. When those are chosen and the application is executed, a topic cloud will appear, visualizing the frequency of the related topics in the comments. And on the other side, a chart showing the frequency of those topics quantitatively will appear. Finally, at the bottom, first 4 comments will be shown and the percentage of the negative/positive comments will be shown on a pie chart and their distribution over the given time interval will be shown on the graph near it. The mockup of the application interface is given below:
 
+![Web Application Mockup](Images/Home.png)
+
  
 
 **5.**	**Design Constraints**
