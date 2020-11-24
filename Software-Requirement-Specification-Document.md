@@ -1,8 +1,8 @@
 1.	**Introduction**<br><br>
 •	**Purpose**<br>
-The purpose of this document is to present a description of the SWE-573 project. It will explain the purpose and features of the software, the interfaces of the software, what the software will do and the constraints under which it must operate. This document is intended for users of the software and also potential developers.<br>
+The purpose of this document is to present a description of the SWE-573 project. It will explain the purpose and features of the software, the interfaces of the software, what the software will do and the constraints under which it must operate. This document is intended for users of the software and also potential developers.<br><br>
 •	**Product Scope**<br>
-SWE-573 Project Software will be a web application that analyzes trends related to a specific topic by fetching, filtering and processing data from social media such as Twitter or Reddit.<br>
+SWE-573 Project Software will be a web application that analyzes trends related to a specific topic by fetching, filtering and processing data from social media such as Twitter or Reddit.<br><br>
 •	**References**<br>
 Software Github:
 https://github.com/bzgnc/SWE-573
@@ -42,10 +42,10 @@ The volume of data that can be processed should be limited in order to improve t
 
 
 •	**Nonfunctional Requirements**<br>
-	**1**. Git of GitHub will be used for version management.<br>
+	**1.** Git of GitHub will be used for version management.<br>
 	**2.** Wiki of GitHub will be used for documentation.<br>
 	**3.** Twitter API or Reddit API will be used for data acquisition<br>
-        **4.**Python will be used as the programming language<br>
+        **4.** Python will be used as the programming language<br>
 	**5.** Django will be used as the web framework<br>
 	**6.** Postgresql will be used for the relational tables.<br>
 	**7.** MongoDB will be used for the unstructured data.<br>
