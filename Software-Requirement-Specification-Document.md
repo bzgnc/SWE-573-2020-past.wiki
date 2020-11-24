@@ -31,14 +31,14 @@ The volume of data that can be processed should be limited in order to improve t
 6.	 System Features
 
 •	Functional Requirements
-	Software will be a web application
-	Login and signup pages will be implemented to hold user profiles.
-	Application will use APIs to gather data from various social media.
-	An input field will require a keyword from the user.
-	A date interval input will be required from the user.
-	Topic frequency will be visualized qualitatively with a topic cloud and quantitatively with a bar chart.
-	Positivity/negativity of the comments will be analyzed and visualized with a pie chart. Changes with the time will also be shown with a graph.
-	First few comments will be shown in a window.
+        1. Software will be a web application
+        2. Login and signup pages will be implemented to hold user profiles.
+        3. Application will use APIs to gather data from various social media.
+        4. An input field will require a keyword from the user.
+	5. A date interval input will be required from the user.
+        6. Topic frequency will be visualized qualitatively with a topic cloud and quantitatively with a bar chart.
+        7. Positivity/negativity of the comments will be analyzed and visualized with a pie chart. Changes with the time will also be shown with a    graph.
+        8. First few comments will be shown in a window.
 
 
 •	Nonfunctional Requirements
