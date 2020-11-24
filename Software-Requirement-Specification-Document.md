@@ -30,7 +30,7 @@ The volume of data that can be processed should be limited in order to improve t
 
 6.	 **System Features**
 
-•	**Functional Requirements**<br>
+•	**Functional Requirements**<br><br>
         **1.** Software will be a web application<br>
         **2.** Login and signup pages will be implemented to hold user profiles.<br>
         **3.** Application will use APIs to gather data from various social media.<br>
@@ -41,7 +41,7 @@ The volume of data that can be processed should be limited in order to improve t
         **8.** First few comments will be shown in a window.<br>
 
 
-•	**Nonfunctional Requirements**<br>
+•	**Nonfunctional Requirements**<br><br>
 	**1.** Git of GitHub will be used for version management.<br>
 	**2.** Wiki of GitHub will be used for documentation.<br>
 	**3.** Twitter API or Reddit API will be used for data acquisition<br>
