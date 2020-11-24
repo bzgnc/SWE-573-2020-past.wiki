@@ -1,8 +1,8 @@
-1.	**Introduction**<br>
+1.	**Introduction**<br><br>
 •	**Purpose**<br>
-The purpose of this document is to present a description of the SWE-573 project. It will explain the purpose and features of the software, the interfaces of the software, what the software will do and the constraints under which it must operate. This document is intended for users of the software and also potential developers.
+The purpose of this document is to present a description of the SWE-573 project. It will explain the purpose and features of the software, the interfaces of the software, what the software will do and the constraints under which it must operate. This document is intended for users of the software and also potential developers.<br>
 •	**Product Scope**<br>
-SWE-573 Project Software will be a web application that analyzes trends related to a specific topic by fetching, filtering and processing data from social media such as Twitter or Reddit.
+SWE-573 Project Software will be a web application that analyzes trends related to a specific topic by fetching, filtering and processing data from social media such as Twitter or Reddit.<br>
 •	**References**<br>
 Software Github:
 https://github.com/bzgnc/SWE-573
