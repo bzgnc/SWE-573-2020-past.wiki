@@ -1,4 +1,4 @@
-1.	**Introduction**<br><br>
+**1.**	**Introduction**<br><br>
 •	**Purpose**<br>
 The purpose of this document is to present a description of the SWE-573 project. It will explain the purpose and features of the software, the interfaces of the software, what the software will do and the constraints under which it must operate. This document is intended for users of the software and also potential developers.<br><br>
 •	**Product Scope**<br>
@@ -7,28 +7,28 @@ SWE-573 Project Software will be a web application that analyzes trends related 
 Software Github:
 https://github.com/bzgnc/SWE-573
 
-2.	**Intended Audience**
+**2.**	**Intended Audience**
 
 •	Typical Users, such as students, who want to use the application for analyzing trends on social media.<br>
 •	Advanced/Professional Users, such as engineers or researchers, who want to use the software for more detailed analysis of a specific topic.<br>
 •	Programmers who are interested in working on the project by further developing it or fix existing bugs.<br>
 
 
-3.	**Intended Use**
+**3.**	**Intended Use**
 
 This product is to be used to analyze the trends and observe the reactions of the people for a specific topic over the social media. For example, a good use case would be analyzing the psychological effects of the interventions of governments, such as lockdowns, masks, against COVID19 on the people.
 
-4.	**Overall Description**
+**4.**	**Overall Description**
 
 Firstly, user will be met with a login screen. After authenticating, the user will reach the application interface. The interface includes a form for keyword selection and a drop down list of available social medias. It also requires the user to enter the date interval for the analysis to be performed. When those are chosen and the application is executed, a topic cloud will appear, visualizing the frequency of the related topics in the comments. And on the other side, a chart showing the frequency of those topics quantitatively will appear. Finally, at the bottom, first 4 comments will be shown and the percentage of the negative/positive comments will be shown on a pie chart and their distribution over the given time interval will be shown on the graph near it. The mockup of the application interface is given below:
 
  
 
-5.	**Design Constraints**
+**5.**	**Design Constraints**
 
 The volume of data that can be processed should be limited in order to improve the performance and not to exceed the hardware limitations. Either a sampling among the acquired data should be implemented or the date interval should be limited to a maximum value (i.e. 1 year) .
 
-6.	 **System Features**
+**6.**	 **System Features**
 
 •	**Functional Requirements**<br><br>
         **1.** Software will be a web application<br>
